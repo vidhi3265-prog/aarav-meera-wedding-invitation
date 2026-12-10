@@ -1,0 +1,6 @@
+{
+  "name": "Aarav & Meera — Royal 3D Wedding Invitation",
+  "description": "An interactive 3D twilight courtyard wedding invitation experience featuring animated characters, a carved mandap, Sangeet dance floor, and digital invitation reveal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

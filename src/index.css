@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #100c1e;
+    color: #f8f2e8;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+/* Subtle gold filigree border pattern for the digital invitation card */
+.invitation-frame {
+  background: radial-gradient(circle at top center, #78172b 0%, #4b0b1a 62%, #2f0610 100%);
+  box-shadow:
+    0 28px 80px rgba(0, 0, 0, 0.72),
+    inset 0 0 0 1px rgba(230, 168, 50, 0.35);
+}
+
+.invitation-inner-border {
+  border: 1px solid rgba(230, 168, 50, 0.42);
+}
+
+/* Custom thin scrollbar inside invitation card modal on smaller screens */
+.card-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+.card-scroll::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.04);
+}
+.card-scroll::-webkit-scrollbar-thumb {
+  background: rgba(230, 168, 50, 0.38);
+  border-radius: 3px;
+}
